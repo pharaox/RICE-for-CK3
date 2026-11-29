@@ -7,6 +7,6 @@ tags={
 	"Events"
 	"Decisions"
 }
-name="RICE + EPE Compatibility Patch"
-supported_version="1.20.*"
+name="RICE + EPE Compatibility Patch Unofficial"
+supported_version="1.21.*"
 remote_file_id="2553043828"

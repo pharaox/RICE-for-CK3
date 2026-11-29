@@ -380,7 +380,7 @@ greenlandic = {
 # 		requires_dlc_flag = hybridize_culture
 # 	}
 	
-# 	name_list = name_list_norse
+# 	name_list = name_list_icelandic
 	
 # 	coa_gfx = { norse_coa_gfx western_coa_gfx }
 # 	building_gfx = { norse_building_gfx }
