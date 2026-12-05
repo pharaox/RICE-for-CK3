@@ -178,6 +178,15 @@
 			add_special_district = RICE_bawarij_den_01_district
 		}
 	}
+	title:b_suq-socotra.title_province = {
+		if = {
+			limit = {
+				has_duchy_capital_district_slot = yes
+				has_duchy_capital_district = no
+			}
+			add_duchy_capital_district = RICE_socotra_dragon_blood_forest_01_district
+		}
+	}
 
 	if = {
 		limit = {

@@ -18,6 +18,17 @@
 		}
 	}
 
+	# Add Breton pasture building from BAO
+	title:b_vannes.title_province = {
+		if = {
+			limit = {
+				has_duchy_capital_district_slot = yes
+				has_duchy_capital_district = no
+			}
+			add_duchy_capital_district = bao_free_range_01_district
+		}
+	}
+
 	culture:breton = {
 		if = {
 			limit = { has_cultural_tradition = tradition_storytellers }
