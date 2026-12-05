@@ -292,7 +292,7 @@
 			add_trait = diligent
 			add_trait = education_martial_3
 			give_random_commander_trait_effect = yes
-			get_title = title:c_nih # Give him something
+			get_title = title:c_farah # Give him something
 			RICE_setup_new_granted_ruler_bonuses_effect = yes
 			#get_title = title:c_qain
 			add_character_modifier = {
