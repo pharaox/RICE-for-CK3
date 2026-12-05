@@ -575,8 +575,12 @@
 				name = RICE_aghlabid_greek_event_troops
 			}
 		}
-		character:RICE_sicily_jewish_001 = {
+		character:sawdanid_867_3 = {
 			add_character_flag = blocked_from_leaving
+			set_relation_friend = {
+				target = character:163094
+				reason = RICE_friend_reason_placeholder
+			}
 			trigger_event = {
 				id = sicily.0070
 				years = { 1 5 }

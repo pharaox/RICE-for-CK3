@@ -29,7 +29,6 @@
  RICE_sicily_taifa_event_troops:0 "Sicilian Taifa Forces"
  RICE_sicily_ties_reason_placeholder:0 "[CHARACTER.GetShortUIName|U] and [TARGET_CHARACTER.GetShortUIName] built ties between their respective realms thanks to shared administrative customs and practices."
  Abu_Aaron:0 "Abu Aaron"
- dynn_RICE_jewish_abu_aaron:0 "of Babylon"
  dynn_RICE_sicily_africanus:0 "Africanus"
  war_RICE_1066_sicily_conquest_of_bari:0 "Norman Conquest of Bari"
  RICE_sicily_north_african_famine_recovery.title:0 "Region in [GetGeographicalRegion('RICE_ifriqiya_region').GetNameNoTooltip] recovers from famine"
