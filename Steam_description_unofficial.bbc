@@ -39,7 +39,7 @@ CK3 1.21 replaced special and duchy buildings with districts, renamed developmen
 [*] New vanilla conventions followed, e.g. control values for men-at-arms, title types for adventurer camps, and AI values for duchy districts.
 [*] The new counties of Sicily and Apulia (Trapani, Catania, Caltagirone, Taranto) get the RICE setups of the counties they came from, the Sawdan aspiration's "Control Rome" objective uses the new county of Rome, and RICE's regions include the new duchies.
 [*] Start setups adjusted to the new history, e.g. Cao Yijin now starts as Count of Liaoquan in 867.
-[*] Characters that vanilla added in 1.21 replace RICE's own versions: the Najahids, Li Mingzhen's family, Pei Xiu, and the merchants Wuhsha al-Dallala, Hugo von Hildesheim, and Guglielmo Grasso.
+[*] Characters that vanilla added in 1.21 replace RICE's own versions: the Najahids, Li Mingzhen's family, Pei Xiu, Abu Aaron, and the merchants Wuhsha al-Dallala, Hugo von Hildesheim, and Guglielmo Grasso.
 [*] RICE's wars use the new 1.21 war end effects, and its border raids destroy buildings, as vanilla's do since 1.21. The Norman adventure grants fewer troops, as vanilla's Varangian adventure does since 1.21.
 [*] The Luxor temple, church, and mosque are separate districts now, switched by the "Rededicate Luxor Temple" decision.
 [*] Restored the holy sites that vanilla removed in 1.20, which some RICE faiths still had.
@@ -62,12 +62,6 @@ Some changes needed decisions only the author can make. In each case, this updat
 [/list]
 
 The full lists are in the pull requests linked above.
-
-[h2]Known limitations[/h2]
-
-[list]
-[*] [b]Duchy districts at game start:[/b] 1.21 can't create duchy districts by script, so the Tiraz factories (Ahvaz, Cordoba, Cairo), the Breton free range (Vannes), and the Socotra dragon blood forest are no longer placed at game start. They can still be built.
-[/list]
 
 [h2]Is it playable?[/h2]
 
