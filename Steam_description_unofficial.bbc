@@ -90,7 +90,8 @@ The beta also contained the unfinished [b]"Jats and Sammitiya"[/b] flavor pack, 
 [list]
 [*] Use this mod [b]instead of[/b] the original RICE, never both. Disable the original RICE in your playset.
 [*] Load it in the same place as the original RICE.
-[*] Only RICE itself is updated. RICE works with EPE without any compatibility patch. The only difference is that RICE's own cultures use RICE appearances instead of EPE's. The existing RICE + EPE patch still works on 1.20 if you want EPE appearances for them, but it's outdated and undoes some minor RICE changes (traditions for a few cultures, some coats of arms and bookmark portraits).
+[*] Only RICE itself is updated. RICE works with EPE without any compatibility patch. The only difference is that RICE's own cultures use RICE appearances instead of EPE's. If you want EPE appearances for them, use the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3850585226]RICE + EPE Compatibility Patch Unofficial for 1.21[/url] by Ada, made for this update with cybrxkhan's blessing. Load it after both RICE and EPE.
+[*] According to its modders, Culture Expanded (CE) is compatible with RICE again without a patch, as it was before 1.19.
 [/list]
 
 [h2]Reporting issues[/h2]
