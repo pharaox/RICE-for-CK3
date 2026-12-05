@@ -34,6 +34,8 @@ Start **867** as the **Ganzhou Uyghur ruler**, who holds Heihe (`c_heihe`).
 - **Tenets of rites:** in the faith view, the Mandaean rite has Communal Identity instead of Christian Syncretism, and the Valentinian rite has Christian Syncretism instead of Esotericism.
 - **Restored holy sites:** the Meroitic (`meroitic_pagan`), Arabic pagan (`arabic_pagan`) and Bahnar (`bahnar_pagan`) faiths list the Napata (Meroe), Yamama and Preah Vihear holy sites, with names and modifiers. A faith with no adherents is missing from the religion view: convert yourself with `effect set_character_faith = faith:<key>`, check your own faith, and convert back.
 - **Rome:** the Sawdan aspiration (held by the ruler of Bari) names Roma, not Vaticano, in its "Control Rome" objective.
+- **Sistan:** Ali ibn al-Layth, Ya'qub's brother, holds Farah (`c_farah`), and Dawud ibn Abdallah holds Nih (`c_nih`).
+- **Bari:** in the bookmark screen, Sawdan's friend Abu Aaron has no Karling coat of arms. In the game, Sawdan's court has one Aaron, vanilla's Aharon (`sawdanid_867_3`), who is Sawdan's friend. **(optional)** Run `play 163094`, then `effect character:sawdanid_867_3 = { trigger_event = sicily.0070 }`: "Aharon Prepares to Leave" mentions your friendship.
 
 ## 2. 1066: Egypt, Sicily and Normandy (40 min)
 
@@ -42,7 +44,7 @@ Start **1066** as **Futuh al-Shami** (`RICE_fatimid_african_003`), whom RICE's N
 ### 2.1 Game start districts (10 min)
 
 - **Qus** has the Luxor Church as its special district.
-- **Duchy districts:** the Tiraz factories (Cairo, Ahvaz, Cordoba), Breton free range (Vannes) and dragon blood forest (Suq Socotra) are no longer placed at game start, since 1.21 can't create duchy districts by script (author question 2).
+- **Duchy districts:** Ahvaz, Cordoba and Cairo have the Tiraz factories as their duchy districts, Vannes the Breton free range, and Suq Socotra the dragon blood forest. The Tiraz factories are at level 2 in Ahvaz, and at level 1 in Cordoba, as the Andalusians get Royal Prerogative only in 1178. `error.log` has no `add_building` errors for the Tiraz factories.
 - **Vannes:** the Carnac Stones special district. **Nantes** has the Guerande Salterns county modifier, whose tax shows as a typed tax (e.g. commerce or maritime), not as a general tax.
 - **Suq Socotra:** the Bawarij den.
 - **Wadi Allaqi** (`b_allaqi`): the mine shows a monthly mining tax.
