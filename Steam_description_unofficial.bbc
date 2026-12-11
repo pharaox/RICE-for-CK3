@@ -63,6 +63,12 @@ Some changes needed decisions only the author can make. In each case, this updat
 
 The full lists are in the pull requests linked above.
 
+[h2]Known limitations[/h2]
+
+[list]
+[*] [b]Duchy district buildings:[/b] RICE's duchy districts, e.g. the Tiraz factories or the Socotra dragon blood forest, have slots for the staple district's buildings, but only at tier I. Vanilla requires a staple district of the same tier, or the Theodosian or Aurelian Walls, for the higher tiers, which is what their tooltip says.
+[/list]
+
 [h2]Is it playable?[/h2]
 
 Yes. The update was tested by:
